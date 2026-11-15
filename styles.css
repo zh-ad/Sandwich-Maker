@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  /* 1. Brand Colors */
+  --primary-color: #DA291C;          /* Vibrant fast-food red */
+  --primary-hover: #B51F14;          /* Darker red for hover/active states */
+  --secondary-color: #FFC72C;        /* Warm golden yellow */
+  --secondary-hover: #E6B01E;        /* Deeper gold for button hover */
+  --accent-color: #264F36;           /* Deep forest green for badges/highlights */
+
+  /* 2. Layout & Surface Colors */
+  --bg-color: #FFFDF7;               /* Warm cream main page background */
+  --surface-color: #FFFFFF;          /* Pure white for cards, modals, panels */
+  --surface-alt-color: #F7F4EB;      /* Soft beige for inactive tabs or inputs */
+  --header-bg: #DA291C;              /* Top navigation bar background */
+  --header-text: #FFFFFF;            /* Navigation links and header text */
+  --footer-bg: #27251F;              /* Dark espresso charcoal footer */
+  --footer-text: #F7F4EB;            /* Light text for footer */
+
+  /* 3. Typography Colors */
+  --text-color: #27251F;             /* Main body and heading text */
+  --text-muted: #6F6C65;             /* Subtitles, calories, secondary info */
+  --text-light: #FFFFFF;             /* Text on primary/dark backgrounds */
+  --text-on-secondary: #27251F;      /* High-contrast dark text on yellow buttons */
+
+  /* 4. Semantic / Status Colors */
+  --success-color: #2E7D32;          /* Order confirmed / ingredient added */
+  --warning-color: #F57C00;          /* Max layers reached / dietary alert */
+  --danger-color: #C62828;           /* Remove item / clear sandwich */
+  --border-color: #E6E1D6;           /* Subtle warm divider and card border */
+
+  /* 5. Typography Settings */
+  --font-heading: 'Fredoka', 'Arial Rounded MT Bold', sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-size-sm: 0.875rem;          /* 14px */
+  --font-size-base: 1rem;            /* 16px */
+  --font-size-lg: 1.25rem;           /* 20px */
+  --font-size-xl: 1.75rem;           /* 28px */
+  --font-weight-normal: 400;
+  --font-weight-medium: 600;
+  --font-weight-bold: 700;
+
+  /* 6. Borders, Shadows & Spacing */
+  --radius-sm: 8px;                  /* Inputs, small tags */
+  --radius-md: 14px;                 /* Ingredient cards, panels */
+  --radius-pill: 9999px;             /* Rounded CTA buttons */
+  --shadow-sm: 0 2px 6px rgba(39, 37, 31, 0.06);
+  --shadow-md: 0 6px 16px rgba(39, 37, 31, 0.10);
+  --shadow-hover: 0 10px 24px rgba(218, 41, 28, 0.15);
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
