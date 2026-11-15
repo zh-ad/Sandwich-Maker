@@ -1,6 +1,89 @@
 @import url('styles.css');
 
-.header {
-  background-color: var(--bg-color)
-  
+div{
+  font-family: var(--font-heading);
+  font-size: 20px;
+  color: var(--header-text);
+  white-space: nowrap;
+} 
+
+header {
+  position: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--header-bg);
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 70px;
+  box-shadow: var(--shadow-sm);
+  border-bottom: 5px solid var(--secondary-color);
+  min-width: 910px;
 }
+
+.left-section-header{
+  width: 400px;
+}
+
+.left-section-header div{
+  color: orange;
+  padding-left: 20px;
+}
+
+.hungry{
+  color:var(--secondary-color); 
+  font-size: 25px;
+}
+
+.middle-section-header{
+  flex: 1;
+  font-size: 35px;
+  font-weight: bold;
+  text-align: center;
+  padding-right: 80px;
+}
+
+.right-section-header{
+  display: inline-block;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-right: 20px;
+}
+
+.user-icon{
+  width: 30px;
+  filter: brightness(0) invert(1);
+}
+
+.cart-icon, .notifications-icon {
+  width: 30px;
+  filter: brightness(0) invert(1);
+  position: relative;
+  margin-right: 8px;
+}
+
+.notifications-icon{
+  width: 25px;
+}
+
+.cart-section-container, .notifications-section-container{
+  margin-right: 20px;
+}
+
+.cart-icon-container, .notifications-icon-container{
+  position: relative;
+}
+
+.articles-count, .notifications-count{
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background-color: var(--secondary-color);
+  color: black;
+  padding: 1px 6px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+

@@ -44,7 +44,7 @@
   --radius-sm: 8px;                  /* Inputs, small tags */
   --radius-md: 14px;                 /* Ingredient cards, panels */
   --radius-pill: 9999px;             /* Rounded CTA buttons */
-  --shadow-sm: 0 2px 6px rgba(39, 37, 31, 0.06);
+  --shadow-sm: 0 6px 6px rgba(39, 37, 31, 0.06);
   --shadow-md: 0 6px 16px rgba(39, 37, 31, 0.10);
   --shadow-hover: 0 10px 24px rgba(218, 41, 28, 0.15);
   --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
