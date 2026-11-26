@@ -1,0 +1,85 @@
+@import url('styles.css');
+
+nav{
+  display: inline-block;
+  position: fixed;
+  background-color: var(--secondary-color);
+  top: 110px;
+  bottom: 10px;
+  left: 10px;
+  width: 250px;
+  height: 550px;
+  min-height: 550px;
+  border-radius: 30px;
+  border: 4px solid var(--primary-color); 
+  padding: 8px 10px;
+  box-shadow: 0px 0px 10px rgba(0,0,0,.15);
+}
+
+.dashboard-container{
+  display: flex;
+  align-items: center;
+}
+
+.burger-icon{
+  width: 40px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.dashboard-text{
+  font-size: 30px;
+  color: var(--primary-color);
+}
+
+.dashboard-elements-container{
+  margin-top: 40px;
+  padding: 10px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.dashboard-element{
+  display: block;
+}
+
+.element-container{
+  display: flex;
+  align-items: center;
+  position: absolute;
+  right: 0;
+  left: 0;
+  padding-left: 15px;
+  transition: all .15s;
+}
+
+.element-icon{
+  width: 40px;
+  margin-right: 20px;
+}
+
+
+.element-container-text{
+  color: var(--primary-color);
+  transition: all .15s;
+}
+
+.element-container:hover{
+  background-color: var(--primary-color);
+}
+
+.element-container:hover{
+  background-color: var(--primary-color);
+  cursor: pointer;
+}
+
+.element-container:hover .element-container-text{
+  color: var(--secondary-color);
+  cursor: pointer;
+}
+
+.element-container:hover .element-icon{ 
+  filter: brightness(0) saturate(100%) invert(84%) sepia(51%) saturate(1148%) hue-rotate(345deg) brightness(101%) contrast(106%);
+  cursor: pointer;
+}

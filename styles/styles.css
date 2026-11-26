@@ -9,8 +9,8 @@
   --accent-color: #264F36;           /* Deep forest green for badges/highlights */
 
   /* 2. Layout & Surface Colors */
-  --bg-color: #FFFDF7;               /* Warm cream main page background */
-  --surface-color: #FFFFFF;          /* Pure white for cards, modals, panels */
+  --bg-color: #fff2ca;               /* Warm cream main page background */
+  --surface-color: #ffd4a2;          /* Pure white for cards, modals, panels */
   --surface-alt-color: #F7F4EB;      /* Soft beige for inactive tabs or inputs */
   --header-bg: #DA291C;              /* Top navigation bar background */
   --header-text: #FFFFFF;            /* Navigation links and header text */

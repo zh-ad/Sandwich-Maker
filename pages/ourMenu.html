@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hungry?</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+    <link rel="stylesheet" href="../styles/header.css">
+    <link rel="stylesheet" href="../styles/general.css">
+    <link rel="stylesheet" href="../styles/navigator.css">
+    <link rel="stylesheet" href="../stylesInPage/sandwich.css">
+    <link rel="stylesheet" href="../stylesInPage/inPage.css">
+    <link rel="stylesheet" href="../stylesInPage/general.css">
+    <link rel="stylesheet" href="../stylesInPage/ourMenu.css">
+
+    
+    <body>
+      <header>
+        <div class="left-section-header">
+          <div class="hungry">
+            HUNGRY &quest;
+          </div>
+
+          <div class="slogan">
+            Make your own Meal 
+          </div>
+        </div>
+
+        <div class="middle-section-header">
+          <p class="middle-section-header-text">
+            MEAL Maker
+          </p>
+        </div>
+
+        <div class="right-section-header">
+
+          <div class="cart-section-container">
+            <div class="cart-icon-container">
+              <img class="cart-icon" src="../icons/cart.svg">
+              <div class="articles-count">
+                5
+              </div>
+            </div>
+          </div>
+
+          <div class="notifications-section-container">
+            <div class="notifications-icon-container">
+              <img class="notifications-icon" src="../icons/notifications.svg">
+              <div class="notifications-count">
+                15
+              </div>
+            </div>
+          </div>
+
+          <div class="user-section-container">
+            <img class="user-icon" src="../icons/user.svg">
+          </div>
+          
+        </div>
+      </header>
+
+      <nav>
+
+        <div class="dashboard-container">
+          <img class="burger-icon" src="../icons/burger.svg">
+          <div class="dashboard-text">Dashboard</div>
+        </div>
+
+        <div class="dashboard-elements-container">
+
+          <a href="http://127.0.0.1:5500/pages/home.html">
+              <div class="dashboard-element-active" data-file="pages/home.html">
+              <div class="element-container">
+                <img class="element-icon" src="../icons/home.svg">
+                <p class="element-container-text"> Home </p>
+              </div>
+            </div>
+          </a>
+
+          
+
+          <div class="dashboard-element" data-file="pages/favourites.html">
+            <div class="element-container">
+              <img class="element-icon" src="../icons/favourites.svg">
+              <p class="element-container-text"> My Favourites </p>
+            </div>
+          </div>
+
+          <div class="dashboard-element" data-file="pages/ourMenu.html">
+            <div class="element-container-active">
+              <img class="element-icon-active" src="../icons/menu.svg">
+              <p class="element-container-active-text"> Our Menu </p>
+            </div>
+          </div>
+
+          <a href="http://127.0.0.1:5500/pages/makeSandwich.html">
+            <div class="dashboard-element" data-file="pages/makeSandwich.html">
+              <div class="element-container">
+                <img class="element-icon" src="../icons/sandwich.svg">
+                <p class="element-container-text"> Make your Sandwich </p>
+              </div>
+            </div>
+          </a>
+
+          <div class="dashboard-element" data-file="pages/supplement.html">
+            <div class="element-container">
+              <img class="element-icon" src="../icons/supplement.svg">
+              <p class="element-container-text"> A Supplement? </p>
+            </div>
+          </div>
+          
+          <div class="dashboard-element" data-file="pages/drink.html">
+            <div class="element-container">
+              <img class="element-icon" src="../icons/drink.svg">
+              <p class="element-container-text"> A Drink? </p>
+            </div>
+          </div>
+
+          <div class="dashboard-element" data-file="pages/desserts.html">
+            <div class="element-container">
+              <img class="element-icon" src="../icons/dessert.svg">
+              <p class="element-container-text"> A Dessert? </p>
+            </div>
+          </div>
+
+          
+        </div>
+      </nav>
+
+      <main>
+        <div class="menu">
+
+          <div class="product-container">
+            <div class="product-top-section">
+              <div class="product-picture">
+                <div class="sandwich-container">
+                  <div class="sandwich" style="height: 200px; width: 200px;">
+                    <div class="layer shadow"></div>
+                    <div class="layer bread-bottom"></div>
+                    <div class="layer lettuce"></div>
+                    <div class="layer minced-meat"></div>
+                    <div class="layer cheese"></div>
+                    <div class="layer tomato t1"></div>
+                    <div class="layer tomato t2"></div>
+                    <div class="layer bread-top"></div>
+                  </div>
+                </div>
+              </div>
+              <img src="../icons/add-to-favourites.svg" class="add-to-favourite-icon">
+              <img src="../icons/add-to-favourite-active.svg" class="add-to-favourite-icon-active">
+            </div>
+
+            <div class="product-info">
+              <div class="product-name">Sandwich Gambo </div>
+              <div class="product-description">
+                <strong>Ingredients:</strong> minced meat, cheese, lettuce, tomato
+              </div>
+              <div class="product-price">
+                <span style="text-decoration: line-through;">69,99</span> 54,99 <span style="font-size: 20px;">DHS</span>
+              </div>
+            </div>
+            
+            
+            <div class="add-to-cart">
+              Add to cart
+            </div>
+          </div>
+
+          <div class="product-container">
+            <div class="product-top-section">
+              <div class="product-picture">
+                <div class="sandwich-container">
+                  <div class="sandwich" style="height: 200px; width: 200px;">
+                    <div class="layer shadow"></div>
+                    <div class="layer bread-bottom"></div>
+                    <div class="layer lettuce"></div>
+                    <div class="layer chicken"></div>
+                    <div class="layer cheese"></div>
+                    <div class="layer tomato t1"></div>
+                    <div class="layer tomato t2"></div>
+                    <div class="layer bread-top"></div>
+                  </div>
+                </div>
+              </div>
+              <img src="../icons/add-to-favourites.svg" class="add-to-favourite-icon">
+              <img src="../icons/add-to-favourite-active.svg" class="add-to-favourite-icon-active">
+            </div>
+
+            <div class="product-info">
+              <div class="product-name">Sandwich Chicken </div>
+              <div class="product-description">
+                <strong>Ingredients:</strong> chicken, cheese, lettuce, tomato
+              </div>
+              <div class="product-price">
+                47,95 <span style="font-size: 20px;">DHS</span>
+              </div>
+            </div>
+            
+            
+            <div class="add-to-cart">
+              Add to cart
+            </div>
+          </div>
+          
+          <div class="product-container">
+            <div class="product-top-section">
+              <div class="product-picture">
+                <div class="sandwich-container">
+                  <div class="sandwich" style="height: 200px; width: 200px;">
+                    <div class="layer shadow"></div>
+                    <div class="layer bread-bottom"></div>
+                    <div class="layer lettuce"></div>
+                    <div class="layer charcuterie"></div>
+                    <div class="layer cheese"></div>
+                    <div class="layer tomato t1"></div>
+                    <div class="layer tomato t2"></div>
+                    <div class="layer bread-top"></div>
+                  </div>
+                </div>
+              </div>
+              <img src="../icons/add-to-favourites.svg" class="add-to-favourite-icon">
+              <img src="../icons/add-to-favourite-active.svg" class="add-to-favourite-icon-active">
+            </div>
+
+            <div class="product-info">
+              <div class="product-name">Sandwich Charcuterie </div>
+              <div class="product-description">
+                <strong>Ingredients:</strong> jambon, cheese, lettuce, tomato
+              </div>
+              <div class="product-price">
+                34,99 <span style="font-size: 20px;">DHS</span>
+              </div>
+            </div>
+            
+            
+            <div class="add-to-cart">
+              Add to cart
+            </div>
+          </div>
+
+          <div class="product-container">
+            <div class="product-top-section">
+              <div class="product-picture">
+                <div class="sandwich-container">
+                  <div class="sandwich" style="height: 200px; width: 200px;">
+                    <div class="layer shadow"></div>
+                    <div class="layer bread-bottom"></div>
+                    <div class="layer lettuce"></div>
+                    <div class="layer thon"></div>
+                    <div class="layer cheese"></div>
+                    <div class="layer tomato t1"></div>
+                    <div class="layer tomato t2"></div>
+                    <div class="layer bread-top"></div>
+                  </div>
+                </div>
+              </div>
+              <img src="../icons/add-to-favourites.svg" class="add-to-favourite-icon">
+              <img src="../icons/add-to-favourite-active.svg" class="add-to-favourite-icon-active">
+            </div>
+
+            <div class="product-info">
+              <div class="product-name">Sandwich Thon </div>
+              <div class="product-description">
+                <strong>Ingredients:</strong> tuna, cheese, lettuce, tomato
+              </div>
+              <div class="product-price">
+                24,99 <span style="font-size: 20px;">DHS</span>
+              </div>
+            </div>
+            
+            
+            <div class="add-to-cart">
+              Add to cart
+            </div>
+          </div>
+
+          <div class="product-container">
+            <div class="product-top-section">
+              <div class="product-picture">
+                <div class="sandwich-container">
+                  <div class="sandwich" style="height: 200px; width: 200px;">
+                    <div class="layer shadow"></div>
+                    <div class="layer bread-bottom"></div>
+                    <div class="layer lettuce"></div>
+                    <div class="layer avocado"></div>
+                    <div class="layer tomato t1"></div>
+                    <div class="layer tomato t2"></div>
+                    <div class="layer bread-top"></div>
+                  </div>
+                </div>
+              </div>
+              <img src="../icons/add-to-favourites.svg" class="add-to-favourite-icon">
+              <img src="../icons/add-to-favourite-active.svg" class="add-to-favourite-icon-active">
+            </div>
+
+            <div class="product-info">
+              <div class="product-name">Sandwich Avocado </div>
+              <div class="product-description">
+                <strong>Ingredients:</strong> avocado, lettuce, tomato
+              </div>
+              <div class="product-price">
+                29,99 <span style="font-size: 20px;">DHS</span>
+              </div>
+            </div>
+            
+            
+            <div class="add-to-cart">
+              Add to cart
+            </div>
+          </div>
+        
+        </div>
+      </main>
+
+    </body>
+  </head>
+</html>

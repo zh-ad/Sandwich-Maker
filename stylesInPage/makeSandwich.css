@@ -1,0 +1,11 @@
+@import url(../styles/styles.css);
+
+.ingredients{
+  height: 80px;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  background-color: var(--surface-color);
+  border: 2px solid var(--primary-color);
+}

@@ -1,0 +1,148 @@
+.sandwich {
+  position: relative;
+  transform-style: preserve-3d;
+  transform: rotateX(60deg) rotateZ(-45deg);
+}
+
+.layer {
+  position: absolute;
+  inset: 0;
+  box-sizing: border-box;
+}
+
+.shadow {
+  border-radius: 24px;
+  background: rgba(0, 0, 0, 0.25);
+  filter: blur(18px);
+  transform: translateZ(-14px);
+}
+
+.bread-bottom {
+  border-radius: 22px;
+  background: #f3d5a5;
+  border: 8px solid #b56e2d;
+  transform: translateZ(0px);
+  box-shadow:
+    -1px 1px 0 #9c5b21, -2px 2px 0 #9c5b21, -3px 3px 0 #9c5b21, -4px 4px 0 #9c5b21,
+    -5px 5px 0 #9c5b21, -6px 6px 0 #9c5b21, -7px 7px 0 #8a4e1a, -8px 8px 0 #8a4e1a,
+    -9px 9px 0 #8a4e1a, -10px 10px 0 #8a4e1a, -11px 11px 0 #8a4e1a, -12px 12px 0 #8a4e1a;
+}
+
+.bread-top {
+  border-radius: 22px;
+  background: radial-gradient(circle at 35% 35%, #eab676, #d48c46);
+  border: 8px solid #a65e20;
+  transform: translateZ(38px);
+  box-shadow:
+    -1px 1px 0 #8f4f19, -2px 2px 0 #8f4f19, -3px 3px 0 #8f4f19, -4px 4px 0 #8f4f19,
+    -5px 5px 0 #8f4f19, -6px 6px 0 #8f4f19, -7px 7px 0 #7a4213, -8px 8px 0 #7a4213,
+    -9px 9px 0 #7a4213, -10px 10px 0 #7a4213, -11px 11px 0 #7a4213, -12px 12px 0 #7a4213,
+    -16px 16px 14px rgba(0, 0, 0, 0.22);
+}
+
+.lettuce {
+  inset: -12px;
+  background: #5cb85c;
+  border-radius: 42% 58% 47% 53% / 55% 44% 56% 45%;
+  transform: translateZ(5px);
+  box-shadow:
+    -1px 1px 0 #3d8b3d, -2px 2px 0 #3d8b3d, -3px 3px 0 #3d8b3d,
+    -4px 4px 0 #2e6b2e, -5px 5px 0 #2e6b2e,
+    -8px 8px 10px rgba(0, 0, 0, 0.2);
+}
+
+.minced-meat {
+  inset: 4px;
+  border-radius: 28px;
+  background: #6b3a24;
+  transform: translateZ(17px);
+  box-shadow:
+    -1px 1px 0 #522a18, -2px 2px 0 #522a18, -3px 3px 0 #522a18, -4px 4px 0 #522a18,
+    -5px 5px 0 #522a18, -6px 6px 0 #522a18, -7px 7px 0 #452213, -8px 8px 0 #452213,
+    -9px 9px 0 #452213, -10px 10px 0 #452213, -11px 11px 0 #452213, -12px 12px 0 #452213,
+    -13px 13px 0 #381b0f, -14px 14px 0 #381b0f;
+}
+
+.cheese {
+  inset: 15px;
+  border-radius: 10px;
+  background: #ffc72c;
+  transform: translateZ(21px) rotateZ(45deg);
+  box-shadow:
+    0 1px 0 #e0a800, 0 2px 0 #e0a800, 0 3px 0 #e0a800,
+    0 4px 0 #c99600, 0 5px 0 #c99600;
+}
+
+.tomato {
+  inset: auto;
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  background: #e03c31;
+  border: 5px solid #c0281e;
+  transform: translateZ(27px);
+  box-shadow:
+    -1px 1px 0 #a11f17, -2px 2px 0 #a11f17, -3px 3px 0 #a11f17,
+    -4px 4px 0 #8a1912, -5px 5px 0 #8a1912, -6px 6px 0 #8a1912;
+}
+
+.tomato.t1 { left: -8px; top: 45px; }
+.tomato.t2 { right: 45px; bottom: -8px; }
+
+.chicken {
+  z-index: 10;
+  inset: 4px;
+  border-radius: 34px 22px 30px 24px;
+  background: linear-gradient(135deg, #f0c28a, #d89b5c);
+  border: 3px solid #c48445;
+  box-shadow: -2px 2px 0 #b07338, -4px 4px 0 #99602b, -6px 6px 0 #855222, -10px 10px 0 #855222, -10px 10px 0 #573515,-10px 10px 0 #855222,-10px 10px 0 #855222,-10px 10px 0 #855222;
+}
+
+.charcuterie {
+  inset: 5px;
+  border-radius: 26px 36px 24px 32px;
+  background: repeating-linear-gradient(
+    -45deg,
+    #b8323a 0px, #b8323a 8px,
+    #e8d5d2 8px, #e8d5d2 10px
+  );
+  border: 3px solid #8f1f26;
+  box-shadow: -2px 2px 0 #78171d, -4px 4px 0 #bb3941, -10px 10px 0 #dd4953;;
+}
+
+.sausage {
+  background: transparent;
+}
+.sausage::before,
+.sausage::after {
+  content: "";
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  height: 30px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #c94a38, #9c2f21);
+  border: 3px solid #7d2217;
+  box-shadow: -2px 2px 0 #661a11, -4px 4px 0 #4f130c, -6px 6px 0 #4f130c;
+}
+.sausage::before { top: 48px; }
+.sausage::after  { top: 96px; }
+
+.thon {
+  inset: 1px;
+  border-radius: 30px;
+  background:
+    radial-gradient(circle at 28% 35%, #d9a773 0 10px, transparent 11px),
+    radial-gradient(circle at 68% 58%, #c28d59 0 12px, transparent 13px),
+    #e5be93;
+  border: 3px solid #b58454;
+  box-shadow: -2px 2px 0 #9c6f43, -4px 4px 0 #825b35, -6px 6px 0 #825b35;
+}
+
+.avocado {
+  inset: 2px;
+  border-radius: 24px 32px 22px 30px;
+  background: linear-gradient(135deg, #8cc63f, #689f28);
+  border: 3px solid #52801c;
+  box-shadow: -2px 2px 0 #426915, -4px 4px 0 #33520f;
+}

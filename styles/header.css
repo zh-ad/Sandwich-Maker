@@ -16,32 +16,49 @@ header {
   top: 0;
   right: 0;
   left: 0;
-  height: 70px;
+  height: 80px;
   box-shadow: var(--shadow-sm);
   border-bottom: 5px solid var(--secondary-color);
-  min-width: 910px;
+  min-width: 1000px;
+  z-index: 100;
 }
 
 .left-section-header{
   width: 400px;
-}
-
-.left-section-header div{
-  color: orange;
   padding-left: 20px;
 }
 
-.hungry{
-  color:var(--secondary-color); 
-  font-size: 25px;
+.slogan{
+  color: orange;
 }
+
+.hungry{
+  cursor: pointer;
+  font-size: 35px;
+  display: inline-block;
+}
+
 
 .middle-section-header{
   flex: 1;
-  font-size: 35px;
+  font-size: 60px;
   font-weight: bold;
   text-align: center;
-  padding-right: 80px;
+  padding-right: 90px;
+}
+
+.middle-section-header-text{
+  transition: color .15s;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.middle-section-header-text:hover, .hungry:hover{
+  color: var(--secondary-color);
+}
+
+.middle-section-header-text:active, .hungry:active{
+  color: var(--secondary-hover);
 }
 
 .right-section-header{
@@ -53,27 +70,33 @@ header {
 }
 
 .user-icon{
-  width: 30px;
+  width: 40px;
   filter: brightness(0) invert(1);
+  cursor: pointer;
+  transition: filter .2s;
 }
 
 .cart-icon, .notifications-icon {
-  width: 30px;
+  width: 40px;
   filter: brightness(0) invert(1);
   position: relative;
   margin-right: 8px;
+  cursor: pointer;
 }
 
 .notifications-icon{
-  width: 25px;
+  width: 33px;
+  cursor: pointer;
 }
 
 .cart-section-container, .notifications-section-container{
   margin-right: 20px;
+  cursor: pointer;
 }
 
 .cart-icon-container, .notifications-icon-container{
   position: relative;
+  cursor: pointer;
 }
 
 .articles-count, .notifications-count{
@@ -87,3 +110,6 @@ header {
   font-size: 12px;
 }
 
+.user-icon:hover, .cart-icon:hover, .notifications-icon:hover{
+  filter: brightness(0) saturate(100%) invert(84%) sepia(51%) saturate(1148%) hue-rotate(345deg) brightness(101%) contrast(106%);
+}
