@@ -1,0 +1,23 @@
+@import url(../styles/styles.css);
+@import url(ourMenu.css);
+
+/* Drink Page Specific Styles */
+.extra-product-img-wrap {
+  width: 200px;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.extra-product-img {
+  max-width: 190px;
+  max-height: 190px;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 12px rgba(0, 0, 0, 0.22));
+  transition: transform 0.2s ease;
+}
+
+.product-container:hover .extra-product-img {
+  transform: scale(1.06);
+}

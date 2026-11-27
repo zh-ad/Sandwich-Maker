@@ -1,30 +1,18 @@
-// Line 1: Select sidebar items and the target <main> container
-const navItems = document.querySelectorAll('.dashboard-element');
-const contentArea = document.getElementById('content-area');
+/* ==========================================================================
+   dashbordNavigation.js - Compatibility Loader for Modular js/ Files
+   (If a page loads js/catalog.js ... js/navigation.js directly, this is a no-op)
+   ========================================================================== */
+(function () {
+  if (window.MealMaker && window.MealMaker.initApp) return;
+  const prefix = window.location.pathname.includes('/pages/') ? '../' : '';
+  const modules = ['js/catalog.js', 'js/state.js', 'js/cart.js', 'js/sandwichBuilder.js', 'js/menuViews.js', 'js/navigation.js'];
 
-// Line 2: Define an asynchronous function to fetch and inject an HTML file
-async function loadPage(filePath) {
-  // Line 3: Request the external HTML file from the server
-  const response = await fetch(filePath);
-
-  // Line 4: Extract the raw HTML string from the HTTP response
-  const htmlString = await response.text();
-
-  // Line 5: Replace the inside of <main> with the fetched HTML
-  contentArea.innerHTML = htmlString;
-}
-
-// Line 6: Attach click listeners to each sidebar button
-navItems.forEach((clickedItem) => {
-  clickedItem.addEventListener('click', () => {
-    navItems.forEach((item) => item.classList.remove('active'));
-    clickedItem.classList.add('active');
-
-    // Line 7: Read the file path from 'data-file' and load it
-    const fileToLoad = clickedItem.dataset.file;
-    loadPage(fileToLoad);
-  });
-});
-
-// Line 8: Automatically load the Home page when the site first opens
-loadPage('pages/home.html');
+  function loadNext(idx) {
+    if (idx >= modules.length) return;
+    const s = document.createElement('script');
+    s.src = prefix + modules[idx];
+    s.onload = () => loadNext(idx + 1);
+    document.body.appendChild(s);
+  }
+  loadNext(0);
+})();

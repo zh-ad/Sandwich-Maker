@@ -111,3 +111,112 @@
   box-shadow: 0px 0px 10px rgba(0,0,0);
 }
 
+.menu-page-wrap {
+  width: 100%;
+  padding-right: 24px;
+  padding-bottom: 40px;
+}
+
+.menu-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 22px;
+  flex-wrap: wrap;
+  background-color: var(--surface-color);
+  border: 4px solid var(--accent-color);
+  border-radius: 30px;
+  padding: 14px 22px;
+}
+
+.menu-toolbar-title {
+  font-size: 28px;
+  color: var(--accent-color);
+}
+
+.menu-search-input {
+  padding: 10px 16px;
+  border: 3px solid var(--accent-color);
+  border-radius: 25px;
+  background-color: var(--bg-color);
+  font-family: var(--font-heading);
+  font-size: 17px;
+  color: var(--text-color);
+  min-width: 240px;
+}
+
+.menu-filter-group {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.menu-filter-btn {
+  background-color: var(--bg-color);
+  color: var(--accent-color);
+  border: 3px solid var(--accent-color);
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-family: var(--font-heading);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.menu-filter-btn.active,
+.menu-filter-btn:hover {
+  background-color: var(--secondary-color);
+  color: var(--text-color);
+}
+
+.product-Container-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.customize-btn {
+  font-size: 17px;
+  color: var(--accent-color);
+  background-color: var(--bg-color);
+  border: 3px solid var(--accent-color);
+  border-radius: 30px;
+  padding: 5px 22px;
+  cursor: pointer;
+}
+
+.customize-btn:hover {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.add-to-favourite-icon.is-fav {
+  opacity: 0 !important;
+}
+
+.add-to-favourite-icon-active.is-fav {
+  opacity: 1 !important;
+}
+
+.extra-product-img-wrap {
+  width: 200px;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.extra-product-img {
+  max-width: 190px;
+  max-height: 190px;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 12px rgba(0, 0, 0, 0.22));
+  transition: transform 0.2s ease;
+}
+
+.product-container:hover .extra-product-img {
+  transform: scale(1.06);
+}
+

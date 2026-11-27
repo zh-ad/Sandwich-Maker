@@ -4,6 +4,11 @@
   transform: rotateX(60deg) rotateZ(-45deg);
 }
 
+.sandwich.builder-sandwich {
+  transform: rotateX(70deg) rotateZ(-38deg);
+  transition: transform 0.25s ease;
+}
+
 .layer {
   position: absolute;
   inset: 0;
@@ -95,6 +100,7 @@
   border-radius: 34px 22px 30px 24px;
   background: linear-gradient(135deg, #f0c28a, #d89b5c);
   border: 3px solid #c48445;
+  transform: translateZ(17px);
   box-shadow: -2px 2px 0 #b07338, -4px 4px 0 #99602b, -6px 6px 0 #855222, -10px 10px 0 #855222, -10px 10px 0 #573515,-10px 10px 0 #855222,-10px 10px 0 #855222,-10px 10px 0 #855222;
 }
 
@@ -107,11 +113,13 @@
     #e8d5d2 8px, #e8d5d2 10px
   );
   border: 3px solid #8f1f26;
+  transform: translateZ(17px);
   box-shadow: -2px 2px 0 #78171d, -4px 4px 0 #bb3941, -10px 10px 0 #dd4953;;
 }
 
 .sausage {
   background: transparent;
+  transform: translateZ(17px);
 }
 .sausage::before,
 .sausage::after {
@@ -136,6 +144,7 @@
     radial-gradient(circle at 68% 58%, #c28d59 0 12px, transparent 13px),
     #e5be93;
   border: 3px solid #b58454;
+  transform: translateZ(17px);
   box-shadow: -2px 2px 0 #9c6f43, -4px 4px 0 #825b35, -6px 6px 0 #825b35;
 }
 
@@ -144,5 +153,89 @@
   border-radius: 24px 32px 22px 30px;
   background: linear-gradient(135deg, #8cc63f, #689f28);
   border: 3px solid #52801c;
+  transform: translateZ(17px);
   box-shadow: -2px 2px 0 #426915, -4px 4px 0 #33520f;
+}
+
+.bread-bottom.wheat,
+.bread-top.wheat {
+  background: radial-gradient(circle at 35% 35%, #c58c56, #9d6634);
+  border-color: #6f421a;
+}
+
+.bread-bottom.brioche,
+.bread-top.brioche {
+  background: radial-gradient(circle at 35% 35%, #f5b952, #cf7a1f);
+  border-color: #87470b;
+}
+
+.cheese.white-cheese {
+  background: #f7f2df;
+  box-shadow:
+    0 1px 0 #ded8c1, 0 2px 0 #ded8c1, 0 3px 0 #c7c0a8,
+    0 4px 0 #b3ac94, 0 5px 0 #b3ac94;
+}
+
+.onion {
+  inset: 20px;
+  border-radius: 50%;
+  background: transparent;
+  border: 7px solid #e6d1ec;
+  box-shadow:
+    0 0 0 4px #8f3975,
+    -2px 2px 0 4px #6b2456,
+    inset 0 0 0 3px #b5619d;
+}
+
+.pickles {
+  inset: auto;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #79a834 45%, #4a7018 90%);
+  border: 4px dashed #324f0c;
+  box-shadow: -1px 1px 0 #2b420b, -2px 2px 0 #2b420b, -3px 3px 0 #1f3008;
+}
+
+.pickles.p1 { left: 16px; top: 18px; }
+.pickles.p2 { right: 20px; bottom: 20px; }
+
+.egg {
+  inset: 14px;
+  border-radius: 46% 54% 48% 52% / 52% 45% 55% 48%;
+  background: radial-gradient(circle at 52% 48%, #ffae00 0 26%, #e08e00 27% 31%, #fffdf7 32% 100%);
+  border: 3px solid #d8c39e;
+  box-shadow: -2px 2px 0 #c2ab84, -4px 4px 0 #a38d68;
+}
+
+.sauce {
+  inset: 22px;
+  border-radius: 38% 62% 55% 45% / 48% 58% 42% 52%;
+  opacity: 0.92;
+  height: 75%;
+  width: 75%;
+}
+
+.sauce.algerienne {
+  background: radial-gradient(circle at 40% 40%, #f28c38, #d45b12);
+  box-shadow: -1px 1px 0 #a64308, -2px 2px 0 #a64308;
+}
+
+.sauce.biggy {
+  background: radial-gradient(circle at 40% 40%, #f4c150, #d69824);
+  box-shadow: -1px 1px 0 #ad7815, -2px 2px 0 #ad7815;
+}
+
+.sauce.harissa {
+  background: radial-gradient(circle at 40% 40%, #d42c20, #99170e);
+  box-shadow: -1px 1px 0 #6e0e07, -2px 2px 0 #6e0e07;
+}
+
+.sauce.mayo {
+  background: radial-gradient(circle at 40% 40%, #fffbe6, #e8dfc1);
+  box-shadow: -1px 1px 0 #cfc4a3, -2px 2px 0 #cfc4a3;
+}
+
+.layer {
+  transition: transform 0.22s ease, opacity 0.18s ease;
 }

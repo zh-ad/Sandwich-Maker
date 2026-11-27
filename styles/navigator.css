@@ -83,3 +83,47 @@ nav{
   filter: brightness(0) saturate(100%) invert(84%) sepia(51%) saturate(1148%) hue-rotate(345deg) brightness(101%) contrast(106%);
   cursor: pointer;
 }
+
+nav {
+  transition: width 0.2s ease;
+  z-index: 90;
+}
+
+nav.nav-collapsed {
+  width: 72px;
+  padding: 8px 6px;
+}
+
+nav.nav-collapsed .dashboard-container {
+  justify-content: center;
+}
+
+nav.nav-collapsed .burger-icon {
+  margin-right: 0;
+}
+
+nav.nav-collapsed .dashboard-text,
+nav.nav-collapsed .element-container-text,
+nav.nav-collapsed .element-container-active-text {
+  display: none;
+}
+
+nav.nav-collapsed .element-container,
+nav.nav-collapsed .element-container-active {
+  padding-left: 0;
+  justify-content: center;
+  height: 54px;
+}
+
+nav.nav-collapsed .element-icon,
+nav.nav-collapsed .element-icon-active {
+  margin-right: 0;
+}
+
+body.sidebar-collapsed main {
+  margin-left: 115px;
+}
+
+body.sidebar-collapsed .ingredients {
+  left: 115px;
+}

@@ -1,0 +1,9 @@
+@import url(../styles/styles.css);
+@import url(ourMenu.css);
+
+/* Favourites Page Specific Styles */
+.favourites-empty-card {
+  grid-column: 1 / -1;
+  padding: 45px;
+  text-align: center;
+}

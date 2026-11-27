@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My Favourites - MEAL Maker</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+    <link rel="stylesheet" href="../styles/header.css">
+    <link rel="stylesheet" href="../styles/general.css">
+    <link rel="stylesheet" href="../styles/navigator.css">
+    <link rel="stylesheet" href="../styles/modals.css">
+    <link rel="stylesheet" href="../stylesInPage/general.css">
+    <link rel="stylesheet" href="../stylesInPage/inPage.css">
+    <link rel="stylesheet" href="../stylesInPage/sandwich.css">
+    <link rel="stylesheet" href="../stylesInPage/favourites.css">
+  </head>
+  <body>
+    <header>
+      <div class="left-section-header">
+        <div class="hungry">HUNGRY &quest;</div>
+        <div class="slogan">Make your own Meal</div>
+      </div>
+      <div class="middle-section-header">
+        <p class="middle-section-header-text">MEAL Maker</p>
+      </div>
+      <div class="right-section-header">
+        <div class="cart-section-container">
+          <div class="cart-icon-container">
+            <img class="cart-icon" src="../icons/cart.svg">
+            <div class="articles-count">1</div>
+          </div>
+        </div>
+        <div class="notifications-section-container">
+          <div class="notifications-icon-container">
+            <img class="notifications-icon" src="../icons/notifications.svg">
+            <div class="notifications-count">2</div>
+          </div>
+        </div>
+        <div class="user-section-container">
+          <img class="user-icon" src="../icons/user.svg">
+        </div>
+      </div>
+    </header>
+
+    <nav>
+      <div class="dashboard-container">
+        <img class="burger-icon" src="../icons/burger.svg">
+        <div class="dashboard-text">Dashboard</div>
+      </div>
+      <div class="dashboard-elements-container">
+        <a href="home.html">
+          <div class="dashboard-element" data-file="pages/home.html">
+            <div class="element-container">
+              <img class="element-icon" src="../icons/home.svg">
+              <p class="element-container-text">Home</p>
+            </div>
+          </div>
+        </a>
+        <a href="favourites.html">
+          <div class="dashboard-element-active" data-file="pages/favourites.html">
+            <div class="element-container-active">
+              <img class="element-icon-active" src="../icons/favourites.svg">
+              <p class="element-container-active-text">My Favourites</p>
+            </div>
+          </div>
+        </a>
+        <a href="ourMenu.html">
+          <div class="dashboard-element" data-file="pages/ourMenu.html">
+            <div class="element-container">
+              <img class="element-icon" src="../icons/menu.svg">
+              <p class="element-container-text">Our Menu</p>
+            </div>
+          </div>
+        </a>
+        <a href="makeSandwich.html">
+          <div class="dashboard-element" data-file="pages/makeSandwich.html">
+            <div class="element-container">
+              <img class="element-icon" src="../icons/sandwich.svg">
+              <p class="element-container-text">Make your Sandwich</p>
+            </div>
+          </div>
+        </a>
+        <a href="supplement.html">
+          <div class="dashboard-element" data-file="pages/supplement.html">
+            <div class="element-container">
+              <img class="element-icon" src="../icons/supplement.svg">
+              <p class="element-container-text">A Supplement?</p>
+            </div>
+          </div>
+        </a>
+        <a href="drink.html">
+          <div class="dashboard-element" data-file="pages/drink.html">
+            <div class="element-container">
+              <img class="element-icon" src="../icons/drink.svg">
+              <p class="element-container-text">A Drink?</p>
+            </div>
+          </div>
+        </a>
+        <a href="desserts.html">
+          <div class="dashboard-element" data-file="pages/desserts.html">
+            <div class="element-container">
+              <img class="element-icon" src="../icons/dessert.svg">
+              <p class="element-container-text">A Dessert?</p>
+            </div>
+          </div>
+        </a>
+      </div>
+    </nav>
+
+    <main id="content-area">
+      <div class="menu-page-wrap">
+        <div class="menu-toolbar">
+          <div class="menu-toolbar-title">My Favourites (1)</div>
+          <button class="menu-filter-btn" id="fav-explore-btn">Browse Full Menu</button>
+        </div>
+        <div class="menu">
+          <div class="product-container" data-product-id="sandwich-gambo">
+            <div class="product-top-section">
+              <div class="product-picture">
+                <div class="sandwich-container">
+                  <div class="sandwich" style="height: 200px; width: 200px;">
+                    <div class="layer shadow"></div>
+                    <div class="layer bread-bottom"></div>
+                    <div class="layer lettuce"></div>
+                    <div class="layer minced-meat"></div>
+                    <div class="layer cheese"></div>
+                    <div class="layer tomato t1"></div>
+                    <div class="layer tomato t2"></div>
+                    <div class="layer bread-top"></div>
+                  </div>
+                </div>
+              </div>
+              <img src="../icons/add-to-favourites.svg" class="add-to-favourite-icon is-fav" data-fav-toggle="sandwich-gambo">
+              <img src="../icons/add-to-favourite-active.svg" class="add-to-favourite-icon-active is-fav" data-fav-toggle="sandwich-gambo">
+            </div>
+
+            <div class="product-info">
+              <div class="product-name">Sandwich Gambo</div>
+              <div class="product-description">
+                <strong>Ingredients:</strong> minced meat, cheese, lettuce, tomato
+              </div>
+              <div class="product-price">
+                <span style="text-decoration: line-through;">69,99</span> 54,99 <span style="font-size: 20px;">DHS</span>
+              </div>
+            </div>
+
+            <div class="product-Container-actions">
+              <div class="add-to-cart" data-add-menu="sandwich-gambo">Add to cart</div>
+              <div class="customize-btn" data-customize-menu="sandwich-gambo">Customize layers</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="../js/catalog.js"></script>
+    <script src="../js/state.js"></script>
+    <script src="../js/cart.js"></script>
+    <script src="../js/sandwichBuilder.js"></script>
+    <script src="../js/menuViews.js"></script>
+    <script src="../js/navigation.js"></script>
+  </body>
+</html>
